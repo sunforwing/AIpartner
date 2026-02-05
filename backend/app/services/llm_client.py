@@ -16,15 +16,9 @@ def _get_env(name: str, default: Optional[str] = None) -> Optional[str]:
 async def call_llm(messages: List[Dict[str, str]], max_tokens: int = 1024, temperature: float = 0.6) -> str:
     """调用兼容 OpenAI 的 Chat Completions 接口并返回回复内容。"""
 
-    # api_key = _get_env("LLM_API_KEY","89nmVj0GRh3MXVZVLXvfuQyhBaZrPWH/TWMYcw8LVhM=")
-    # base_url = _get_env(
-    #     "LLM_BASE_URL",
-    #     "https://pjbd5cjc9cbmcqkam55hdbpjmcja88gk.openapi.ai4s.com.cn",
-    # )
-    # model = _get_env("LLM_MODEL")
-    api_key = "sk-cZLHpvImspQFPh9iA2z4bw"
-    base_url = " https://www.litellm.org"
-    model = "gemini/gemini-3-pro-preview"
+    api_key = _get_env("LLM_API_KEY","")
+    base_url = _get_env("LLM_BASE_URL","",)
+    model = _get_env("LLM_MODEL","")
     
     timeout_sec = int(_get_env("LLM_TIMEOUT", "60"))
 
