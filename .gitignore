@@ -1,0 +1,29 @@
+# General
+.DS_Store
+.vscode/
+.idea/
+*.log
+
+# Frontend (Node.js / Vue)
+frontend/node_modules/
+frontend/dist/
+frontend/npm-debug.log*
+frontend/yarn-debug.log*
+frontend/yarn-error.log*
+frontend/local-config.js
+frontend/.env
+frontend/.env.local
+frontend/.env.*.local
+
+# Backend (Python / Flask)
+backend/__pycache__/
+backend/*.py[cod]
+backend/*$py.class
+backend/venv/
+backend/.venv/
+backend/env/
+backend/.env
+backend/instance/
+backend/.pytest_cache/
+backend/coverage.xml
+backend/htmlcov/
